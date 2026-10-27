@@ -6,6 +6,7 @@ VITALIS is local GGUF chat for Android and Windows. Both downloads are developme
 - [Models and privacy](Models-and-privacy)
 - [Testing and evidence](Testing-and-evidence)
 - [Contributing and reporting problems](Contributing)
+- [Developer handbook and complete module reference](Developer-handbook)
 
 [Download releases](https://github.com/Faizze-PI/Vitalis/releases/latest) · [Source](https://github.com/Faizze-PI/Vitalis) · [Open issues](https://github.com/Faizze-PI/Vitalis/issues) · [Actions](https://github.com/Faizze-PI/Vitalis/actions)
 
